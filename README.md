@@ -1,9 +1,10 @@
 # OmniHMR: Non-parametric Human Mesh Recovery across Ages and Anatomies
+### [Project Page](https://agelosk.github.io/omnihmr/)
 
 [Agelos Kratimenos](https://agelosk.github.io/)<sup>1</sup>,
-Georgios Chatzichristodoulou<sup>2</sup>,
-Yufu Wang<sup>1</sup>,
-Petros Maragos<sup>3,4</sup>,
+[Georgios Chatzichristodoulou](https://scholar.google.com/citations?user=QkMD1BkAAAAJ&hl=en)<sup>2</sup>,
+[Yufu Wang](https://yufu-wang.github.io/)<sup>1</sup>,
+[Petros Maragos](https://robotics.ntua.gr/members/maragos/)<sup>3,4</sup>,
 [Kostas Daniilidis](https://www.cis.upenn.edu/~kostas/)<sup>1,2</sup>  
 <sup>1</sup>University of Pennsylvania &nbsp; <sup>2</sup>Robotics Institute, Athena RC &nbsp;
 <sup>3</sup>HERON – Hellenic Robotics Center of Excellence &nbsp; <sup>4</sup>National Technical University of Athens
