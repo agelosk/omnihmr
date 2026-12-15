@@ -1,5 +1,5 @@
 # OmniHMR: Non-parametric Human Mesh Recovery across Ages and Anatomies
-### [Project Page](https://agelosk.github.io/omnihmr/)
+### [Project Page](https://agelosk.github.io/omnihmr/) | [Paper](https://arxiv.org/abs/2612.13981)
 
 [Agelos Kratimenos](https://agelosk.github.io/)<sup>1</sup>,
 [Georgios Chatzichristodoulou](https://scholar.google.com/citations?user=QkMD1BkAAAAJ&hl=en)<sup>2</sup>,
